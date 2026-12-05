@@ -12427,7 +12427,7 @@ cc_prebuilt_library_shared {
                 "vendor.display.config@2.0",
                 "libdisplayconfig.system.qti",
                 "libbinder_ndk",
-                "vendor.qti.hardware.display.config-V16-ndk",
+                "vendor.qti.hardware.display.config-V13-ndk",
                 "libc++",
                 "libc",
                 "libm",
