@@ -355,7 +355,7 @@
         <!-- Type="1", Vertical Scroll boost -->
         <Config
             Id="0x00001080" Type="1" Enable="true" Target="lahaina" Fps="60"
-            Resources="0x41828000, 0x19, 0x40800000, 1000, 0x40800100, 1000, 0x40800200, 1000,
+            Resources="0x41828000, 0x19, 0x40800000, 1555, 0x40800100, 1305, 0x40800200, 1670,
                        0x40C00000, 0x2, 0x43400000, 0x1F40, 0x40C74000, 0xFF, 0x40408000, 0x63,
                        0x41000000, 3, 0x42C10000, 0x1" />
         <Config
@@ -751,7 +751,7 @@
         <!-- Type="1", Drag boost -->
         <Config
             Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="lahaina" Fps="60"
-            Resources="0x41828000, 0x11, 0x40800000, 1000, 0x40800100, 1000, 0x40800200, 1000,
+            Resources="0x41828000, 0x11, 0x40800000, 1555, 0x40800100, 1305, 0x40800200, 1670,
                        0x40C00000, 0x2, 0x43400000, 0x1F40, 0x40C74000, 0xFF, 0x40408000, 0x63,
                        0x41000000, 3" />
         <Config
